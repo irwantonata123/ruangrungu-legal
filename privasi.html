@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kebijakan Privasi · Ruang Rungu</title><link rel="stylesheet" href="style.css"></head>
+<body><header><a class="brand" href="index.html">Ruang Rungu</a><nav><a href="index.html">Beranda</a><a href="privasi.html" aria-current="page">Kebijakan Privasi</a><a href="syarat.html">Syarat Layanan</a><a href="hapus-akun.html">Hapus Akun & Data</a></nav></header>
+<main>
+<h1>Kebijakan Privasi</h1>
+<p class="meta">Berlaku sejak 23 Desember 2026</p>
+<div class="note">Ringkasnya: ceritamu milikmu. Cerita bersifat <b>pribadi</b> secara bawaan dan hanya terlihat oleh orang lain bila kamu sendiri membagikannya. Kami tidak menjual data pribadimu dan tidak memakainya untuk iklan.</div>
+
+<p>Kebijakan ini menjelaskan bagaimana Nata Creative ("kami"), penyelenggara aplikasi Ruang Rungu, mengumpulkan, memakai, menyimpan, dan melindungi data pribadimu, sesuai Undang-Undang No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP).</p>
+
+<h2>1. Data yang kami kumpulkan</h2>
+<table>
+<tr><th>Jenis data</th><th>Contoh</th><th>Untuk apa</th></tr>
+<tr><td>Akun</td><td>Email dan nama dari akun Google atau email yang kamu pakai untuk masuk; atau akun tamu tanpa email</td><td>Masuk, menyimpan ceritamu, memulihkan akun</td></tr>
+<tr><td>Cerita</td><td>Tulisan, rekaman suara (maks. 1 menit), transkrip suara, foto (maks. 2 per cerita), perasaan/emosi, tanggal, folder</td><td>Inti layanan: menyimpan dan menampilkan ceritamu</td></tr>
+<tr><td>Profil komunitas (opsional)</td><td>Nama samaran, cerita yang kamu bagikan, komentar</td><td>Fitur komunitas, hanya bila kamu ikut</td></tr>
+<tr><td>Event (opsional)</td><td>Keikutsertaan event, cerita untuk event, persetujuan masuk buku event</td><td>Menjalankan event bertema</td></tr>
+<tr><td>Langganan</td><td>Status paket, masa uji coba, kode promo yang dipakai</td><td>Mengatur akses fitur Premium</td></tr>
+<tr><td>Teknis</td><td>Token keamanan anti-bot saat masuk, catatan error dasar</td><td>Keamanan dan mencegah penyalahgunaan</td></tr>
+</table>
+<p><b>Yang tidak kami kumpulkan:</b> lokasi, kontak, iklan/ID iklan. Data lokasi pada foto (EXIF) <b>dihapus</b> di HP sebelum foto diunggah. PIN aplikasi disimpan dalam bentuk acak (hash) <b>hanya di HP-mu</b>, tidak dikirim ke server.</p>
+
+<h2>2. Bagaimana data dipakai</h2>
+<ul>
+<li>Menyimpan dan menampilkan ceritamu, kalender, dan statistik perasaan.</li>
+<li><b>Transkripsi (bisa dimatikan di Profil):</b> bila aktif, rekaman suara dikirim ke Google Cloud Speech-to-Text untuk diubah menjadi teks.</li>
+<li><b>Moderasi otomatis:</b> cerita yang kamu bagikan ke komunitas diperiksa otomatis oleh AI (Anthropic Claude) agar komunitas tetap aman.</li>
+<li><b>Buku Cerita AI:</b> bila kamu meminta buku, cerita yang memenuhi syarat dikirim ke AI (Anthropic Claude) untuk disusun menjadi buku. Ini hanya terjadi atas permintaan dan persetujuanmu.</li>
+<li><b>Sumber bantuan krisis:</b> bila ceritamu menunjukkan tanda krisis, aplikasi dapat menampilkan kontak bantuan.</li>
+<li>Pengingat harian dijadwalkan di HP-mu sendiri.</li>
+</ul>
+<p>Kami <b>tidak</b> menjual data pribadi, tidak memakainya untuk iklan, dan tidak membaca ceritamu secara manual kecuali (a) kamu membagikannya ke komunitas atau event, (b) ada laporan pelanggaran, atau (c) diwajibkan hukum.</p>
+
+<h2>3. Pihak pemroses data</h2>
+<p>Kami memakai penyedia layanan berikut yang memproses data atas nama kami:</p>
+<table>
+<tr><th>Penyedia</th><th>Fungsi</th></tr>
+<tr><td>Supabase</td><td>Database, penyimpanan file (suara, foto), dan login</td></tr>
+<tr><td>Google (Sign-In, Cloud Speech-to-Text, Google Play)</td><td>Login dengan Google, transkripsi suara, distribusi aplikasi &amp; pembayaran</td></tr>
+<tr><td>Anthropic (Claude)</td><td>Moderasi otomatis dan penyusunan Buku Cerita AI</td></tr>
+<tr><td>Cloudflare Turnstile</td><td>Pemeriksaan anti-bot saat masuk</td></tr>
+</table>
+<p>Server penyedia tersebut dapat berada di luar Indonesia. Kami memilih penyedia yang menerapkan perlindungan data setara dan memakai koneksi terenkripsi (HTTPS) untuk setiap pengiriman data.</p>
+
+<h2>4. Siapa yang bisa melihat ceritamu</h2>
+<ul>
+<li><b>Bawaan:</b> hanya kamu.</li>
+<li><b>Komunitas:</b> hanya cerita yang kamu pilih untuk dibagikan, tampil dengan <b>nama samaran</b>, tanpa email atau nama asli.</li>
+<li><b>Event:</b> bila kamu ikut event <b>dan</b> menyalakan persetujuan "Ceritaku boleh masuk buku event", tim kami dan mitra penyelenggara event dapat membaca cerita event-mu dan memilihnya untuk buku/antologi event, dengan nama samaran. Persetujuan ini bisa kamu matikan kapan saja; ceritamu lalu dikeluarkan dari pilihan.</li>
+<li><b>Bagikan:</b> bila kamu memakai tombol bagikan, kamu sendiri yang memilih aplikasi tujuan.</li>
+</ul>
+
+<h2>5. Penyimpanan &amp; keamanan</h2>
+<p>Data disimpan selama akunmu aktif. Akses database dibatasi per pengguna (row-level security), file suara dan foto disimpan di folder privat milikmu, dan seluruh koneksi terenkripsi. Tidak ada sistem yang 100% aman, tetapi kami berupaya wajar untuk melindungi datamu.</p>
+
+<h2>6. Hak-hakmu</h2>
+<p>Sesuai UU PDP, kamu berhak mengakses, memperbaiki, menghapus data, menarik persetujuan, dan meminta salinan data. Sebagian besar bisa kamu lakukan langsung di aplikasi (mengubah atau menghapus cerita, mematikan persetujuan event, keluar dari komunitas). Untuk permintaan lain, email <a href="mailto:ruangrungu.app@gmail.com">ruangrungu.app@gmail.com</a>; kami menjawab paling lambat 3 x 24 jam hari kerja.</p>
+
+<h2>7. Menghapus akun</h2>
+<p>Kamu bisa menghapus akun kapan saja dari aplikasi. Semua cerita, rekaman, foto, dan data terkait ikut terhapus. Lihat <a href="hapus-akun.html">Hapus Akun &amp; Data</a>.</p>
+
+<h2>8. Usia pengguna</h2>
+<p>Ruang Rungu ditujukan untuk pengguna berusia <b>18 tahun ke atas</b>. Kami tidak dengan sengaja mengumpulkan data anak. Bila kamu mengetahui ada anak yang memakai aplikasi ini, hubungi kami agar datanya dihapus.</p>
+
+<h2>9. Bukan layanan medis</h2>
+<p>Ruang Rungu adalah ruang bercerita, bukan pengganti bantuan profesional. Bila kamu dalam bahaya atau berpikir untuk menyakiti diri sendiri, segera hubungi layanan darurat 112 atau orang yang kamu percaya.</p>
+
+<h2>10. Perubahan kebijakan</h2>
+<p>Bila kebijakan ini berubah, kami memperbarui tanggal di atas dan memberi tahu lewat aplikasi untuk perubahan penting.</p>
+
+<h2>11. Kontak</h2>
+<p>Nata Creative — <a href="mailto:ruangrungu.app@gmail.com">ruangrungu.app@gmail.com</a></p>
+</main>
+<footer>© 2026 Nata Creative · <a href="mailto:ruangrungu.app@gmail.com">ruangrungu.app@gmail.com</a></footer></body></html>
